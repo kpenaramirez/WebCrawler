@@ -1,4 +1,5 @@
 ﻿# KoBo Toolbox Form‑Updater (Web‑Crawler)
+ 510_global 2023
 
 ## Overview
 A Selenium‑based crawler that logs into a KoBo Toolbox instance, replaces an existing XLSForm with a new one, redeploys the form, and confirms the change. This automates the “replace‑form” workflow that the KoBo API does not expose.
@@ -12,12 +13,6 @@ Humanitarian teams (e.g., Red Cross rescue crews) collect data offline at sea.
 3. **GeckoDriver** (or ChromeDriver) that matches your browser version.  
    *Simplest*: pip install webdriver-manager and let the script download it automatically.
 
-`ash
-# (optional) create a virtual environment
-python -m venv venv
-.\venv\Scripts\activate   # PowerShell; use env\Scripts\activate.bat in cmd
-
-pip install -r requirements.txt
 ## Usage
 Edit scripts/510_WebCrawler.py and replace the placeholders:
 
